@@ -1,0 +1,251 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://frutigeraeroarchive.org/images/wallpapers/materialdictionary149/materialdictionary149_101.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Login Page Styles (modified for blur) */
+.login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.15); /* Adjust transparency */
+    backdrop-filter: blur(60px); /* Add blur effect */
+    border-radius: 20px; /* Match container radius */
+    padding: 30px; /* Add some padding */
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.glossy-button {
+    background: linear-gradient(to bottom, #d1d9e6, #fff);
+    border: 1px solid #a8b3cf;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glossy-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Portfolio Page Styles (modified for blur) */
+.portfolio-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.header {
+    background-color: rgba(173, 216, 230, 0.15); /* Adjust transparency */
+    backdrop-filter: blur(60px); /* Add blur effect */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-bottom: 1px solid #a8b3cf;
+}
+
+.nav-item {
+    text-decoration: none; /* Remove the blue underline */
+    color: #333;
+    display: flex;
+    align-items: center;
+    margin-right: 25px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.nav-item img {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+    border-radius: 5px;
+}
+
+.content {
+    display: flex;
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.left-panel {
+    flex: 2;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-panel h1 {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.left-panel p {
+    line-height: 1.6;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.right-panel {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    background-color: rgba(255, 255, 255, 0.15); /* Adjust transparency */
+    backdrop-filter: blur(60px); /* Add blur effect */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid #d3d3d3;
+    height: 150px;
+    margin-top: 105px;
+}
+
+.item img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.item p {
+    font-size: 0.9em;
+    color: black;
+}
+
+.sidebar {
+    background-color: rgba(173, 216, 230, 0.15); /* Adjust transparency */
+    backdrop-filter: blur(60px); /* Add blur effect */
+    padding: 20px;
+    border-left: 1px solid #a8b3cf;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+
+.sidebar-item {
+    text-decoration: none; /* Remove the blue underline */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-item img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+/* Gallery Page Styles */
+.gallery-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.gallery-description {
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.gallery-description h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.gallery-description p {
+    color: black;
+    line-height: 1.6;
+}
+
+.gallery-container {
+    display: flex; /* Enable flexbox for horizontal centering */
+    flex-wrap: wrap; /* Allow images to wrap to the next line */
+    justify-content: center; /* Horizontally center the images */
+    gap: 20px; /* Add some space between images */
+    padding: 0 20px 20px; /* Add padding to the sides and bottom */
+}
+
+.gallery-item {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(60px);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid #d3d3d3;
+    width: 350px; /* Adjust width as needed */
+}
+
+.gallery-item img {
+    width: 100%; /* Make the image fill the width of the container */
+    height: auto; /* Maintain aspect ratio */
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.gallery-item p {
+    font-size: 0.9em;
+    color: black;
+}
+
+#home-button {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(60px);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
